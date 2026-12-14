@@ -1,0 +1,63 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 980 >>
+stream
+BT
+/F1 16 Tf
+50 780 Td
+(Founder Release Checklist) Tj
+/F1 10 Tf
+0 -28 Td
+(Chapter 18. Check what is honestly true; an unchecked item is the next thing to do.) Tj
+0 -16 Td
+() Tj
+0 -16 Td
+([ ] A defined problem with real evidence \(Chapter 2\)) Tj
+0 -16 Td
+([ ] One primary user, one job, one outcome \(Chapter 3\)) Tj
+0 -16 Td
+([ ] A scoped MVP with written non-goals \(Chapters 4-5\)) Tj
+0 -16 Td
+([ ] Working screens, rules and data \(Chapters 8-10\)) Tj
+0 -16 Td
+([ ] AI only where it earns its place ? or NO_AI_REQUIRED \(Chapter 11\)) Tj
+0 -16 Td
+([ ] Acceptance tests passed with recorded evidence \(Chapter 13\)) Tj
+0 -16 Td
+([ ] Five real sessions observed, fixes shipped \(Chapter 14\)) Tj
+0 -16 Td
+([ ] Metrics tied to decisions, not vanity \(Chapter 15\)) Tj
+0 -16 Td
+([ ] Production boundary agreed before real data \(Chapter 16\)) Tj
+0 -16 Td
+([ ] A dated, verified cost model \(Chapter 17\)) Tj
+0 -16 Td
+([ ] A decision recorded with its reasons \(Chapter 18\)) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1342
+%%EOF

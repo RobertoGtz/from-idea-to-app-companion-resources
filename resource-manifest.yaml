@@ -1,0 +1,38 @@
+version: RESOURCE_PACK_MANIFEST_V1
+pack_version: 1.0.0
+public_url: https://github.com/RobertoGtz/from-idea-to-app-companion-resources/releases/tag/v1.0.0
+verified_for_this_edition: '2026-12-14'
+synthetic_data_only: true
+files:
+- path: README.md
+  bytes: 1561
+- path: idea-to-problem-worksheet.pdf
+  bytes: 1079
+- path: user-interview-script.docx
+  bytes: 2471
+- path: interview-notes-template.docx
+  bytes: 2373
+- path: user-test-script.docx
+  bytes: 2327
+- path: screen-flow-template.pdf
+  bytes: 1052
+- path: launch-checklist.pdf
+  bytes: 1526
+- path: assumption-registry.xlsx
+  bytes: 5665
+- path: mvp-scope-template.xlsx
+  bytes: 4430
+- path: acceptance-tests.xlsx
+  bytes: 6849
+- path: feedback-log.xlsx
+  bytes: 4195
+- path: metrics-dashboard.xlsx
+  bytes: 3937
+- path: cost-calculator.xlsx
+  bytes: 4153
+- path: decision-log.xlsx
+  bytes: 4328
+- path: sample-project/README.md
+  bytes: 271
+- path: sample-project/fictional-prospects.csv
+  bytes: 801
