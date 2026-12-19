@@ -1,0 +1,281 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 2843 >>
+stream
+BT
+/F1 14 Tf
+50 760 Td
+(Softr Reference Build: Maya's Client Intake (Chapter 8)) Tj
+/F1 9 Tf
+0 -22 Td
+(DOCUMENTARY guide: menu names read in Softr's docs on 2026-12-18. Not executed by the) Tj
+0 -15 Td
+(publisher in a live workspace; if a menu has moved, follow the PURPOSE of the step.) Tj
+0 -15 Td
+(Use fictional data only. Steps 16-19 are the field-mapping check \(Chapter 8\).) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 01  Create a test workspace) Tj
+0 -15 Td
+(         WHERE: sign up at softr.io on the Free plan.) Tj
+0 -15 Td
+(         EXPECTED: an empty workspace that only your account can open.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 02  Create the form) Tj
+0 -15 Td
+(         WHERE: Forms in the left navigation, then Create new form; name it "Client Intake) Tj
+0 -15 Td
+(                \(TEST\)".) Tj
+0 -15 Td
+(         EXPECTED: a blank form open in the form builder.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 03  Confirm where answers go) Tj
+0 -15 Td
+(         WHERE: Settings, then Destination.) Tj
+0 -15 Td
+(         EXPECTED: Softr Database selected, which is the default.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 04  Add the fictional-data warning) Tj
+0 -15 Td
+(         WHERE: Steps tab, first step; add a text element above the first question and paste) Tj
+0 -15 Td
+(                the warning from Chapter 5.) Tj
+0 -15 Td
+(         EXPECTED: the warning is the first thing on the form.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 05  Add First name and Email) Tj
+0 -15 Td
+(         WHERE: Steps tab, add a Short text field and an Email field; set the labels from) Tj
+0 -15 Td
+(                the contract and switch on Required.) Tj
+0 -15 Td
+(         EXPECTED: both fields show as required.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 06  Add "What brings you here?") Tj
+0 -15 Td
+(         WHERE: add a Dropdown \(or Quick Select\) field and type the five options exactly as) Tj
+0 -15 Td
+(                in the contract, including Not sure.) Tj
+0 -15 Td
+(         EXPECTED: five options, spelled exactly as in the contract, required.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 07  Add role, timeline and materials) Tj
+0 -15 Td
+(         WHERE: add a Short text field, a Dropdown with the three timeline options, and a) Tj
+0 -15 Td
+(                Checkbox field with the four materials.) Tj
+0 -15 Td
+(         EXPECTED: three more fields; role and timeline required, materials optional.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 08  Add the main question) Tj
+0 -15 Td
+(         WHERE: add a Long text field; under the field's Validation settings, allow at most) Tj
+0 -15 Td
+(                700 characters \(Chapter 9 explains how\).) Tj
+0 -15 Td
+(         EXPECTED: a long text field with a maximum length.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 09  Add the clarification question) Tj
+0 -15 Td
+(         WHERE: add a Long text field labeled "Which of these sounds closest to your) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 2570 >>
+stream
+BT
+/F1 9 Tf
+50 760 Td
+(                situation?") Tj
+0 -15 Td
+(         EXPECTED: the field exists; it is visible to everyone until the next step.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 10  Show it only for Not sure) Tj
+0 -15 Td
+(         WHERE: Logic tab; add a rule that shows the clarification field when "What brings) Tj
+0 -15 Td
+(                you here?" is Not sure.) Tj
+0 -15 Td
+(         EXPECTED: in preview, the question appears only when Not sure is chosen.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 11  Write the endings) Tj
+0 -15 Td
+(         WHERE: Steps, then Ending; Softr calls these personalized endings. Create one) Tj
+0 -15 Td
+(                ending per service from the Chapter 3 guidance table, and use the Logic tab) Tj
+0 -15 Td
+(                to choose which ending shows.) Tj
+0 -15 Td
+(         EXPECTED: five endings, one per answer.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 12  Turn on spam protection) Tj
+0 -15 Td
+(         WHERE: Settings, then Options; enable reCaptcha.) Tj
+0 -15 Td
+(         EXPECTED: reCaptcha shows as enabled.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 13  Publish) Tj
+0 -15 Td
+(         WHERE: Publish, then choose the Softr subdomain \(a custom domain needs a paid) Tj
+0 -15 Td
+(                plan\).) Tj
+0 -15 Td
+(         EXPECTED: a public link; opened in a signed-out browser window, it shows the form) Tj
+0 -15 Td
+(                   without asking for an account.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 14  Submit the sample) Tj
+0 -15 Td
+(         WHERE: open the link on your phone and enter the sample submission below.) Tj
+0 -15 Td
+(         EXPECTED: the Career change ending appears.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 15  Check the record) Tj
+0 -15 Td
+(         WHERE: Databases, then the table your form writes to.) Tj
+0 -15 Td
+(         EXPECTED: one new record, each answer in its own field, with an ID and a creation) Tj
+0 -15 Td
+(                   time added by the database.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 16  Look after the first submission) Tj
+0 -15 Td
+(         WHERE: Open the table and read each field's name.) Tj
+0 -15 Td
+(         EXPECTED: one field per form question.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 17  Match the contract) Tj
+0 -15 Td
+(         WHERE: Where a field carries the label instead of the internal name, rename it in) Tj
+0 -15 Td
+(                the table, then submit the sample again.) Tj
+0 -15 Td
+(         EXPECTED: every column name matches the contract and the new record fills every) Tj
+0 -15 Td
+(                   column.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 18  Record what you found) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1595 >>
+stream
+BT
+/F1 9 Tf
+50 760 Td
+(         WHERE: In form-field-contract.csv, write the database field name you see and the) Tj
+0 -15 Td
+(                date you checked.) Tj
+0 -15 Td
+(         EXPECTED: no row left blank.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 19  Create ai_summary before any workflow needs it) Tj
+0 -15 Td
+(         WHERE: If you plan Chapter 11's optional step, add an empty Long text field named) Tj
+0 -15 Td
+(                ai_summary to the table now. A workflow can only write to a field that) Tj
+0 -15 Td
+(                already exists.) Tj
+0 -15 Td
+(         EXPECTED: an empty ai_summary column.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(CONDITIONAL-FIELD BEHAVIOR \(Chapter 8\): Softr's documentation, as read for this edition,) Tj
+0 -15 Td
+(describes a Required setting on each field and a Logic tab that shows or hides fields, but no) Tj
+0 -15 Td
+(setting that makes a field required only when it is shown, and it does not say how Required) Tj
+0 -15 Td
+(behaves on a hidden field. Set the clarification field to Required and preview both paths.) Tj
+0 -15 Td
+(If a hidden required field blocks the form, make it optional and record the conditional) Tj
+0 -15 Td
+(requirement as a limitation; AT-09 then fails or stays NOT_RUN and Maya checks empty Not sure) Tj
+0 -15 Td
+(clarifications by hand.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STALE CONDITIONAL DATA \(Chapter 9\): if the prospect types a clarification and then changes) Tj
+0 -15 Td
+(the service away from Not sure, the value may remain stored. Maya ignores it, and the AI) Tj
+0 -15 Td
+(workflow in Chapter 11 omits it before the AI step.) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000003092 00000 n 
+0000003218 00000 n 
+0000005840 00000 n 
+0000005966 00000 n 
+0000007613 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+7739
+%%EOF

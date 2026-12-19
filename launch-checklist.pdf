@@ -3,61 +3,172 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
-endobj
-4 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
-5 0 obj
-<< /Length 980 >>
+4 0 obj
+<< /Length 2714 >>
 stream
 BT
-/F1 16 Tf
-50 780 Td
-(Founder Release Checklist) Tj
-/F1 10 Tf
-0 -28 Td
-(Chapter 18. Check what is honestly true; an unchecked item is the next thing to do.) Tj
-0 -16 Td
+/F1 14 Tf
+50 760 Td
+(Final Build and Launch Checklist (Chapter 18)) Tj
+/F1 9 Tf
+0 -22 Td
+(States: DESIGNED / IMPLEMENTED / VERIFIED / NOT_APPLICABLE / NOT_VERIFIED / ACCEPTED_LIMITATION.) Tj
+0 -15 Td
+(A written policy is not an implemented control. An implemented control is not a verified control.) Tj
+0 -15 Td
+(Write the state and the evidence beside every item.) Tj
+0 -15 Td
 () Tj
-0 -16 Td
-([ ] A defined problem with real evidence \(Chapter 2\)) Tj
-0 -16 Td
-([ ] One primary user, one job, one outcome \(Chapter 3\)) Tj
-0 -16 Td
-([ ] A scoped MVP with written non-goals \(Chapters 4-5\)) Tj
-0 -16 Td
-([ ] Working screens, rules and data \(Chapters 8-10\)) Tj
-0 -16 Td
-([ ] AI only where it earns its place ? or NO_AI_REQUIRED \(Chapter 11\)) Tj
-0 -16 Td
-([ ] Acceptance tests passed with recorded evidence \(Chapter 13\)) Tj
-0 -16 Td
-([ ] Five real sessions observed, fixes shipped \(Chapter 14\)) Tj
-0 -16 Td
-([ ] Metrics tied to decisions, not vanity \(Chapter 15\)) Tj
-0 -16 Td
-([ ] Production boundary agreed before real data \(Chapter 16\)) Tj
-0 -16 Td
-([ ] A dated, verified cost model \(Chapter 17\)) Tj
-0 -16 Td
-([ ] A decision recorded with its reasons \(Chapter 18\)) Tj
+0 -15 Td
+(PRODUCT) Tj
+0 -15 Td
+(  [ state: ________ ]  One primary user, one problem, one outcome) Tj
+0 -15 Td
+(  [ state: ________ ]  Non-goals written down) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(DATA) Tj
+0 -15 Td
+(  [ state: ________ ]  Field contract matches the form \(database names checked\)) Tj
+0 -15 Td
+(  [ state: ________ ]  Only fictional records in the table) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(VALIDATION) Tj
+0 -15 Td
+(  [ state: ________ ]  Required fields, choices and length limits) Tj
+0 -15 Td
+(  [ state: ________ ]  Conditional clarification behavior actually verified or recorded as a limitation) Tj
+0 -15 Td
+(  [ state: ________ ]  20-character minimum added only after Chapter 14 evidence) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(DUPLICATES) Tj
+0 -15 Td
+(  [ state: ________ ]  Prevention \(AT-04: exactly one record\)) Tj
+0 -15 Td
+(  [ state: ________ ]  Recovery \(AT-04B: review, never by email alone\)) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(OPTIONAL AI) Tj
+0 -15 Td
+(  [ state: ________ ]  Core flow works with the AI step off) Tj
+0 -15 Td
+(  [ state: ________ ]  Branch before AI omits stale clarification) Tj
+0 -15 Td
+(  [ state: ________ ]  Failure stops the run before Update record) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(TESTING) Tj
+0 -15 Td
+(  [ state: ________ ]  19 tests, each with evidence or NOT_RUN) Tj
+0 -15 Td
+(  [ state: ________ ]  Unique synthetic fixtures; deltas recorded before and after) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(PHASES) Tj
+0 -15 Td
+(  [ state: ________ ]  A: controlled prototype) Tj
+0 -15 Td
+(  [ state: ________ ]  B: independent synthetic test) Tj
+0 -15 Td
+(  [ state: ________ ]  C: real pilot only after this gate) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(METRICS) Tj
+0 -15 Td
+(  [ state: ________ ]  Success criterion and rubric dated before the results) Tj
+0 -15 Td
+(  [ state: ________ ]  Every rate names its denominator; unmeasured numbers say NOT_MEASURED) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(PRODUCTION TRANSITION GATE) Tj
+0 -15 Td
+(  [ state: ________ ]  Record access implemented and verified) Tj
+0 -15 Td
+(  [ state: ________ ]  Retention and deletion implemented and verified, including exports and downloads) Tj
+0 -15 Td
+(  [ state: ________ ]  Deletion rehearsal passed with synthetic production-like record) Tj
+0 -15 Td
+(  [ state: ________ ]  Provider-managed copies identified separately; no impossible erasure promise) Tj
 ET
 endstream
 endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1100 >>
+stream
+BT
+/F1 9 Tf
+50 760 Td
+(  [ state: ________ ]  AI data handling implemented and verified; stale clarification omitted) Tj
+0 -15 Td
+(  [ state: ________ ]  Abuse protection implemented and verified) Tj
+0 -15 Td
+(  [ state: ________ ]  Duplicate risk accepted only with risk, reason and unprotected remainder) Tj
+0 -15 Td
+(  [ state: ________ ]  Real-data warning and production privacy wording implemented) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(COST) Tj
+0 -15 Td
+(  [ state: ________ ]  Three capacity scenarios with dated prices and assumptions; current volume shown separately) Tj
+0 -15 Td
+(  [ state: ________ ]  Contribution, not revenue; workflow actions use documented semantics) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(LIMITATIONS) Tj
+0 -15 Td
+(  [ state: ________ ]  Known limits written, not wished away) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(DECISION) Tj
+0 -15 Td
+(  [ state: ________ ]  Decision, reason, date and revisit date recorded) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(ARTIFACT SYNC) Tj
+0 -15 Td
+(  [ state: ________ ]  Manuscript, resource pack, spreadsheets, guide and test contract carry the same rules) Tj
+0 -15 Td
+() Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
 xref
-0 6
+0 8
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000115 00000 n 
-0000000241 00000 n 
-0000000311 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000002957 00000 n 
+0000003083 00000 n 
+0000004235 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 8 /Root 1 0 R >>
 startxref
-1342
+4361
 %%EOF

@@ -1,6 +1,6 @@
-email,name,what_brings_you_here,target_role,timeline,materials,main_question
-alex.reyes@example.com,Alex Reyes,career change,product manager,a few months,"resume, LinkedIn",Whether my experience reads as senior enough for the switch.
-priya.nair@example.com,Priya Nair,interview prep,data analyst,this month,resume,How to explain a two-year gap without apologizing for it.
-tomas.weber@example.com,Tomas Weber,not sure,operations,exploring,none,I do not know what I need; I just know I am stuck.
-aiko.tanaka@example.com,Aiko Tanaka,resume help,marketing lead,this month,"resume, cover letter",Whether a functional resume would hurt more than it helps.
-marta.ruiz@example.com,Marta Ruiz,LinkedIn,freelance designer,a few months,LinkedIn,How to look credible to corporate clients after years freelancing.
+submission_id,client_name,email,service_interest,target_role,timeline,available_materials,clarification,main_question,ai_summary,created_at
+rec_TEST_0001,Alex,alex.reyes@example.com,Career change,Product manager,In 1-3 months,Resume | LinkedIn profile,,Whether my experience reads as senior enough.,,2026-12-18T11:00:00Z
+rec_TEST_0002,Priya,priya.nair@example.com,Interview prep,Data analyst,This month,Resume,,How to explain a two-year gap without apologizing for it.,,2026-12-18T12:00:00Z
+rec_TEST_0003,Tomas,tomas.weber@example.com,Not sure,Operations,Just exploring,None yet,I keep switching between operations and project roles.,I do not know what I need; I just know I am stuck.,,2026-12-18T13:00:00Z
+rec_TEST_0004,Aiko,aiko.tanaka@example.com,Resume help,Marketing lead,This month,Resume | Cover letter,,Whether a functional resume would hurt more than it helps.,,2026-12-18T14:00:00Z
+rec_TEST_0005,Marta,marta.ruiz@example.com,LinkedIn profile,Freelance designer,In 1-3 months,LinkedIn profile,,How to look credible to corporate clients after years freelancing.,,2026-12-18T15:00:00Z

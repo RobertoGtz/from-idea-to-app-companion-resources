@@ -1,38 +1,298 @@
-version: RESOURCE_PACK_MANIFEST_V1
-pack_version: 1.0.0
-public_url: https://github.com/RobertoGtz/from-idea-to-app-companion-resources/releases/tag/v1.0.0
-verified_for_this_edition: '2026-12-14'
+version: RESOURCE_PACK_MANIFEST_V2
+pack_version: 1.2.0
+public_url: https://github.com/RobertoGtz/from-idea-to-app-companion-resources/releases/tag/v1.2.0
+public_release_status: PENDING_AUTHORIZATION
+zip_asset: From-Idea-to-App-Companion-Resources-1.2.0.zip
+verified_for_this_edition: '2026-12-19'
 synthetic_data_only: true
+derived_from: reader_contract.yaml (READER_CONTRACT_V1, V3)
 files:
-- path: README.md
-  bytes: 1561
-- path: idea-to-problem-worksheet.pdf
-  bytes: 1079
-- path: user-interview-script.docx
-  bytes: 2471
-- path: interview-notes-template.docx
-  bytes: 2373
-- path: user-test-script.docx
-  bytes: 2327
-- path: screen-flow-template.pdf
-  bytes: 1052
-- path: launch-checklist.pdf
-  bytes: 1526
-- path: assumption-registry.xlsx
-  bytes: 5665
-- path: mvp-scope-template.xlsx
-  bytes: 4430
-- path: acceptance-tests.xlsx
-  bytes: 6849
-- path: feedback-log.xlsx
-  bytes: 4195
-- path: metrics-dashboard.xlsx
-  bytes: 3937
-- path: cost-calculator.xlsx
-  bytes: 4153
-- path: decision-log.xlsx
-  bytes: 4328
-- path: sample-project/README.md
-  bytes: 271
-- path: sample-project/fictional-prospects.csv
-  bytes: 801
+  README.md:
+    resource_version: 1.2.0
+    chapter_refs: []
+    sha256: 155390cd6d2e1ab86b9bedbcd645d0acbb6e6a144cba46bbf7ad1012bba6a355
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  acceptance-tests.xlsx:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 13
+    sha256: 254d62b2710ee798dfaf145f32c99a5142172052160a20c48311eb534aef1961
+    opens: true
+    parses: true
+    formula_check: PASS (0 formulas)
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  ai-summary-prompt.txt:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 11
+    sha256: 09351a7bf95c1e1ab9cb97c9a5ba4dfb79f85dc7a61cb69fc53c461d2e35faf3
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  assumption-registry.xlsx:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 4
+    sha256: e099f2601da0c76af1f8b891e69145a357e45246fcd374c37b6fbf1d024bdc06
+    opens: true
+    parses: true
+    formula_check: PASS (0 formulas)
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  capability-status.xlsx:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 13
+    - 16
+    - 18
+    sha256: 48e9cd8288cc4e5217a2df6ee82a7968280b1b4e1759016814814a6e70bc70ae
+    opens: true
+    parses: true
+    formula_check: PASS (0 formulas)
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  cost-calculator.xlsx:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 17
+    sha256: c9e41f3895fc1e3d15fab43be9888bf7ce278bd69afd3aa52e9f7e7cb61e3d1f
+    opens: true
+    parses: true
+    formula_check: PASS (27 formulas)
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  decision-log.xlsx:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 7
+    - 16
+    - 18
+    sha256: 29ae59cf466f944515f1d8861ac6484bf0c4dcc9640d5b9782a5e081b4fad2ee
+    opens: true
+    parses: true
+    formula_check: PASS (0 formulas)
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  experiment-results.xlsx:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 15
+    sha256: da1805bad8d236c7e12dc9d00b43fc378717d3d2ba851f0aacd930f7215bfa13
+    opens: true
+    parses: true
+    formula_check: PASS (8 formulas)
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  feedback-log.xlsx:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 14
+    sha256: aba5e2c2477a89d0d9ff09afc3f48a0c3a25e4cec1bda5b137671a26be400fc1
+    opens: true
+    parses: true
+    formula_check: PASS (0 formulas)
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  form-field-contract.csv:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 3
+    - 8
+    - 9
+    - 10
+    - 11
+    - 16
+    sha256: e53a8811162825b5123693415ff3f1cd2edc39251536373b36a960e47cdcbd22
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  idea-to-problem-worksheet.pdf:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 1
+    - 3
+    sha256: 60584e614e60bf1516a3e3453ffcd1e5b95ecb0d1749b884605d209bddf82533
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  interview-notes-template.docx:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 2
+    sha256: d975234a8055ed4d87e6856735d7aeec378e0505e542c089dd9a0e0c2c57fade
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  launch-checklist.pdf:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 18
+    sha256: 2ad68d40ffd223c86809964c968d9a3698d7b8202932966fb0b0b567b870db8a
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  metrics-dashboard.xlsx:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 15
+    sha256: d981fe643e72cd8a634268c1a230f0fd5bd8139b90a3f3bad80fe282f82bff35
+    opens: true
+    parses: true
+    formula_check: PASS (1 formulas)
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  mvp-scope-template.xlsx:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 4
+    - 5
+    sha256: 791a48e9fbd97b027de746e05a9d4945db15c5e90f6baf101f4204c4980e74d8
+    opens: true
+    parses: true
+    formula_check: PASS (0 formulas)
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  resource-manifest.yaml:
+    resource_version: 1.2.0
+    chapter_refs: []
+    sha256: null
+    hash_note: 'self-hash excluded: a manifest cannot contain the final hash of itself'
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  sample-project/README.md:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 10
+    - 13
+    sha256: 50e3f5177105e19917b5644a6e06d5ac8515b5f54d98d259072df048e4f88c6d
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  sample-project/fictional-prospects.csv:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 10
+    - 13
+    sha256: 3b9f8ed35e0ca7930d4e366e75b23713f628d671724575a0198dab14e27e8b5a
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  sample-submission.json:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 8
+    - 13
+    sha256: a3d2b188544147db17493e7dc1f1c05c2ead18556b1e8778f147e36141d0c596
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  screen-flow-template.pdf:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 6
+    sha256: c52e2a0bf5499e0e410d7bf0660f55a47e29ea644d3cec9de866dd2c0b031968
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  softr-build-guide.pdf:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 8
+    sha256: 79da1b86f6449ffcb80cc9d8b8b4e2c5186fbe94835aa3d2be2a5abebc935a33
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  user-interview-script.docx:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 2
+    sha256: f1409d88b1756815238423f1b40fe8d8a5881b9a81ac80f09ff6c471eadf4d60
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS
+  user-test-script.docx:
+    resource_version: 1.2.0
+    chapter_refs:
+    - 14
+    sha256: b2f99c7790b3d83dc966171c1dc957cdb2c359ecba1df2fc4c4250628dba8cf6
+    opens: true
+    parses: true
+    formula_check: NOT_APPLICABLE
+    synthetic_data_only: true
+    secret_scan: PASS
+    pii_scan: PASS
+    matches_manuscript: PASS

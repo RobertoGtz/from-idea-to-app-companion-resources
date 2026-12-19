@@ -1,0 +1,16 @@
+{
+  "submission_id": "rec_TEST_0001",
+  "client_name": "Alex",
+  "email": "alex.reyes@example.com",
+  "service_interest": "Career change",
+  "target_role": "Product manager",
+  "timeline": "In 1-3 months",
+  "available_materials": [
+    "Resume",
+    "LinkedIn profile"
+  ],
+  "clarification": null,
+  "main_question": "Whether my experience reads as senior enough.",
+  "ai_summary": "",
+  "created_at": "2026-12-18T11:00:00Z"
+}
